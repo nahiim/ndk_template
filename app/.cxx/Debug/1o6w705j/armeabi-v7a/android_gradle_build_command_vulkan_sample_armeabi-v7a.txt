@@ -1,0 +1,7 @@
+Executable : C:\Users\User\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe
+arguments : 
+-C
+C:\Users\User\Desktop\ndk-app-template-main\app\.cxx\Debug\1o6w705j\armeabi-v7a
+vulkan_sample
+jvmArgs : 
+

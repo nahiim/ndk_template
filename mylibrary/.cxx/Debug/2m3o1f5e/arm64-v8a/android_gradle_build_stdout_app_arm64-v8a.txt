@@ -1,0 +1,2 @@
+ninja: Entering directory `C:\Users\User\Desktop\ndk-app-template-main\mylibrary\.cxx\Debug\2m3o1f5e\arm64-v8a'
+ninja: no work to do.

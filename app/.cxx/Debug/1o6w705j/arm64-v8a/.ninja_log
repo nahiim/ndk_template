@@ -1,0 +1,11 @@
+# ninja log v5
+4	1511	7674807124275651	CMakeFiles/app.dir/app.cpp.o	7325a4f911a6437b
+1	796	7673902488157506	CMakeFiles/vulkan_sample.dir/app.cpp.o	f5f14768b0a96ef4
+800	1009	7673902490046571	C:/Users/User/Desktop/ndk-app-template-main/app/build/intermediates/cxx/Debug/1o6w705j/obj/arm64-v8a/libvulkan_sample.so	7fa349173abbd9eb
+22	7548	7673916570246899	CMakeFiles/app_tests.dir/app_test.cpp.o	799d7593045928fc
+2	317	7674825148974608	build.ninja	98f9cabcc72ec01a
+7550	7862	7673916572776923	C:/Users/User/Desktop/ndk-app-template-main/app/build/intermediates/cxx/Debug/1o6w705j/obj/arm64-v8a/libapp_tests.so	2adaaf1936ba5c60
+0	18	0	clean	f4369589d5a883b4
+2	5838	7673916553320318	CMakeFiles/app_impl.dir/app.cpp.o	1d102e7a2abb2095
+6	239	7674811131220907	C:/Users/User/Desktop/ndk-app-template-main/app/build/intermediates/cxx/Debug/1o6w705j/obj/arm64-v8a/libapp.so	b3f98bf9ffeb86d1
+12	1454	7674809244917960	CMakeFiles/app.dir/hdx/hdx.cpp.o	26b8aaf687f0f1f1

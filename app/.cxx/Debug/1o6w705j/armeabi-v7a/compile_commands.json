@@ -1,0 +1,12 @@
+[
+{
+  "directory": "C:/Users/User/Desktop/ndk-app-template-main/app/.cxx/Debug/1o6w705j/armeabi-v7a",
+  "command": "C:\\Users\\User\\AppData\\Local\\Android\\Sdk\\ndk\\25.1.8937393\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=armv7-none-linux-androideabi21 --sysroot=C:/Users/User/AppData/Local/Android/Sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dapp_EXPORTS -IC:/Users/User/Desktop/ndk-app-template-main/app/src/main/cpp -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -std=c++17 -o CMakeFiles\\app.dir\\app.cpp.o -c C:\\Users\\User\\Desktop\\ndk-app-template-main\\app\\src\\main\\cpp\\app.cpp",
+  "file": "C:\\Users\\User\\Desktop\\ndk-app-template-main\\app\\src\\main\\cpp\\app.cpp"
+},
+{
+  "directory": "C:/Users/User/Desktop/ndk-app-template-main/app/.cxx/Debug/1o6w705j/armeabi-v7a",
+  "command": "C:\\Users\\User\\AppData\\Local\\Android\\Sdk\\ndk\\25.1.8937393\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=armv7-none-linux-androideabi21 --sysroot=C:/Users/User/AppData/Local/Android/Sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dapp_EXPORTS -IC:/Users/User/Desktop/ndk-app-template-main/app/src/main/cpp -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -std=c++17 -o CMakeFiles\\app.dir\\hdx\\hdx.cpp.o -c C:\\Users\\User\\Desktop\\ndk-app-template-main\\app\\src\\main\\cpp\\hdx\\hdx.cpp",
+  "file": "C:\\Users\\User\\Desktop\\ndk-app-template-main\\app\\src\\main\\cpp\\hdx\\hdx.cpp"
+}
+]

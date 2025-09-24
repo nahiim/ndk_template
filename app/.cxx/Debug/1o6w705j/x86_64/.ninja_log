@@ -1,0 +1,6 @@
+# ninja log v5
+5	1252	7678039686589015	CMakeFiles/app.dir/app.cpp.o	6efb46c990f9710b
+1253	1468	7678039688379017	C:/Users/User/Desktop/ndk-app-template-main/app/build/intermediates/cxx/Debug/1o6w705j/obj/x86_64/libapp.so	b0350aa9fc5c2a8a
+5	1551	7674465672081745	CMakeFiles/app.dir/hdx.cpp.o	276914a412f1f26d
+14	5100	7678017460657306	CMakeFiles/app.dir/hdx/hdx.cpp.o	7c26edc4df64c6a6
+1	41	0	clean	f4369589d5a883b4

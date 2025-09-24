@@ -1,0 +1,5 @@
+ninja: Entering directory `C:\Users\User\Desktop\ndk-app-template-main\app\.cxx\Debug\1o6w705j\x86'
+[1/4] Building CXX object CMakeFiles/app_impl.dir/app.cpp.o
+[2/4] Linking CXX shared library C:\Users\User\Desktop\ndk-app-template-main\app\build\intermediates\cxx\Debug\1o6w705j\obj\x86\libapp.so
+[3/4] Building CXX object CMakeFiles/app_tests.dir/app_test.cpp.o
+[4/4] Linking CXX shared library C:\Users\User\Desktop\ndk-app-template-main\app\build\intermediates\cxx\Debug\1o6w705j\obj\x86\libapp_tests.so

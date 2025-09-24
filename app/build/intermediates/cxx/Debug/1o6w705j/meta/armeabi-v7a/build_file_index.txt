@@ -1,0 +1,1 @@
+C:\Users\User\Desktop\ndk-app-template-main\app\src\main\cpp\CMakeLists.txt

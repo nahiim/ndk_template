@@ -1,0 +1,3 @@
+C:/Users/User/Desktop/ndk-app-template-main/mylibrary/.cxx/Debug/2m3o1f5e/x86/CMakeFiles/app.dir
+C:/Users/User/Desktop/ndk-app-template-main/mylibrary/.cxx/Debug/2m3o1f5e/x86/CMakeFiles/edit_cache.dir
+C:/Users/User/Desktop/ndk-app-template-main/mylibrary/.cxx/Debug/2m3o1f5e/x86/CMakeFiles/rebuild_cache.dir

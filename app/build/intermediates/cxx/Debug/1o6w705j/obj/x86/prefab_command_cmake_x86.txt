@@ -1,0 +1,20 @@
+Executable : null
+arguments : 
+--build-system
+cmake
+--platform
+android
+--abi
+x86
+--os-version
+21
+--stl
+c++_static
+--ndk-version
+25
+--output
+C:\Users\User\Desktop\ndk-app-template-main\app\.cxx\Debug\1o6w705j\prefab\x86\prefab-configure
+C:\Users\User\.gradle\caches\transforms-3\ae1c7f3a559289e657491e23b34f1677\transformed\jetified-junit-gtest-1.0.0-alpha01\prefab
+C:\Users\User\.gradle\caches\transforms-3\1579034b7f9b8b64d8c3a5104fb2855c\transformed\jetified-googletest-1.11.0-beta-1\prefab
+jvmArgs : 
+

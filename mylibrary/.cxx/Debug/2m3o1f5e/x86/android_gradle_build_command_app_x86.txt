@@ -1,0 +1,7 @@
+Executable : C:\Users\User\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe
+arguments : 
+-C
+C:\Users\User\Desktop\ndk-app-template-main\mylibrary\.cxx\Debug\2m3o1f5e\x86
+app
+jvmArgs : 
+
